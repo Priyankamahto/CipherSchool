@@ -1,0 +1,30 @@
+{
+  "name": "cipherstudio",
+  "version": "1.0.0",
+  "description": "A browser-based React IDE built with Sandpack",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm start --prefix frontend\" \"npm run dev --prefix backend\"",
+    "dev:all": "concurrently \"npm start --prefix frontend\" \"npm run dev --prefix backend\"",
+    "install-all": "npm install && npm install --prefix frontend && npm install --prefix backend",
+    "build": "npm run build --prefix frontend",
+    "start": "npm start --prefix backend"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  },
+  "keywords": [
+    "ide",
+    "react",
+    "sandpack",
+    "code-editor",
+    "browser-ide"
+  ],
+  "author": "",
+  "license": "MIT"
+}
+

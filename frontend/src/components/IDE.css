@@ -1,0 +1,121 @@
+.ide-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+  gap: 12px;
+}
+
+.ide-content {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+  height: calc(100vh - 60px);
+  border-radius: 16px;
+  border: 1px solid var(--glass-border);
+  background: rgba(255,255,255,0.04);
+  box-shadow: var(--glass-shadow);
+  backdrop-filter: blur(10px) saturate(120%);
+}
+
+/* Split view */
+.ide-content.split {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.ide-content.split .file-manager {
+  width: 260px;
+  flex-shrink: 0;
+  border-right: 1px solid var(--glass-border);
+  background: rgba(255,255,255,0.03);
+}
+
+.ide-content.split .editor-section,
+.ide-content.split .preview-section {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  flex: 1;
+  min-width: 0;
+}
+
+/* Editor-only view */
+.ide-content.editor {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+}
+
+.ide-content.editor .editor-section {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* Preview-only view */
+.ide-content.preview {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+}
+
+.ide-content.preview .preview-section {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.editor-section, .preview-section {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  height: 100%;
+}
+
+.editor-header-section,
+.preview-header-section {
+  padding: 10px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  border-bottom: 1px solid var(--glass-border);
+  background: rgba(255,255,255,0.04);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.editor-header-section.dark,
+.preview-header-section.dark {
+  color: var(--text-color);
+}
+
+.editor-header-section.light,
+.preview-header-section.light {
+  color: #222;
+}
+
+.editor-section > div:last-child,
+.preview-section > div:last-child {
+  flex: 1;
+  overflow: hidden;
+}
+
+@media (max-width: 768px) {
+  .ide-content.split {
+    flex-direction: column;
+  }
+  
+  .ide-content.split .file-manager {
+    width: 100%;
+    height: 160px;
+  }
+  
+  .ide-content.editor,
+  .ide-content.preview {
+    grid-template-columns: 1fr;
+    grid-template-rows: 160px 1fr;
+  }
+}
+

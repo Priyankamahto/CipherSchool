@@ -1,0 +1,187 @@
+.file-manager {
+  width: 250px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: rgba(255,255,255,0.03);
+}
+
+.file-manager-header {
+  padding: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--glass-border);
+  background: rgba(255,255,255,0.04);
+}
+
+.file-manager-header h3 {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted-color);
+}
+
+.icon-button {
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.14);
+  color: inherit;
+  cursor: pointer;
+  padding: 6px 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  transition: background-color 0.2s, transform 0.12s;
+}
+
+.icon-button:hover {
+  background-color: rgba(255, 255, 255, 0.12);
+  transform: translateY(-1px);
+}
+
+.icon-button-small {
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.14);
+  color: inherit;
+  cursor: pointer;
+  padding: 4px 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  transition: background-color 0.2s, transform 0.12s;
+}
+
+.icon-button-small:hover {
+  background-color: rgba(255, 255, 255, 0.16);
+  transform: translateY(-1px);
+}
+
+.file-list {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 6px;
+}
+
+.file-item {
+  display: flex;
+  align-items: center;
+  padding: 10px 10px;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.12s;
+  border-radius: 10px;
+  margin: 4px 4px;
+}
+
+.file-item:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+.file-item.active {
+  font-weight: 600;
+  background: linear-gradient(180deg, rgba(124, 77, 255, 0.28), rgba(124, 77, 255, 0.16));
+  border: 1px solid rgba(124, 77, 255, 0.36);
+}
+
+.file-icon {
+  margin-right: 10px;
+  flex-shrink: 0;
+}
+
+.file-name {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.file-actions {
+  display: flex;
+  gap: 6px;
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+.file-item:hover .file-actions {
+  opacity: 1;
+}
+
+.rename-form {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  width: 100%;
+}
+
+.rename-input {
+  flex: 1;
+  border: 1px solid rgba(91, 157, 255, 0.5);
+  border-radius: 8px;
+  padding: 6px 10px;
+  font-size: 13px;
+  font-family: inherit;
+  background-color: rgba(255,255,255,0.06);
+  color: inherit;
+  outline: none;
+  transition: box-shadow 0.2s, border-color 0.2s;
+}
+
+.rename-input:focus {
+  box-shadow: var(--ring);
+  border-color: var(--accent-strong);
+}
+
+.rename-buttons {
+  display: flex;
+  gap: 2px;
+}
+
+/* Theme-specific styles */
+.file-manager.dark .file-manager-header {
+  border-bottom-color: #3e3e42;
+}
+
+.file-manager.dark .file-item {
+  color: #e5e7eb;
+}
+
+.file-manager.dark .file-item:hover {
+  background-color: #2a2d2e;
+}
+
+.file-manager.dark .file-item.active {
+  background-color: #37373d;
+  border-left: 2px solid #007acc;
+}
+
+.file-manager.dark .rename-input {
+  background-color: #3c3c3c;
+  color: #cccccc;
+}
+
+.file-manager.light .file-manager-header {
+  border-bottom-color: #d9d9d9;
+}
+
+.file-manager.light .file-item {
+  color: #1f2937;
+}
+
+.file-manager.light .file-item:hover {
+  background-color: #e8e8e8;
+}
+
+.file-manager.light .file-item.active {
+  background-color: #d0e8ff;
+  border-left: 2px solid #007acc;
+}
+
+.file-manager.light .rename-input {
+  background-color: #ffffff;
+  color: #333333;
+}
+
