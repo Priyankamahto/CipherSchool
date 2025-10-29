@@ -1,209 +1,224 @@
-# 🔒 CipherStudio
+⚡ CipherStudio: The Next-Gen Browser IDE for React
 
-A browser-based React IDE where users can write, run, and preview React code in real-time. Built with React, Sandpack, Node.js, and MongoDB.
+A modern, browser-based development environment that lets you write, run, and preview React applications instantly.
+Powered by React, Sandpack, Node.js, and MongoDB, CipherStudio combines simplicity with real-time performance.
 
-![CipherStudio](https://img.shields.io/badge/CipherStudio-IDE-blue)
+🌟 Overview
 
-## ✨ Features
+CipherStudio transforms your browser into a full-featured React IDE, allowing you to create, edit, and execute code seamlessly — without leaving your browser.
+With live previews, file management, and a customizable interface, it’s ideal for both learners and professionals building React apps on the fly.
 
-### Core Features
-- 📁 **File Management**: Create, delete, rename, and organize project files
-- 💻 **Live Code Editor**: Integrated Sandpack editor with syntax highlighting
-- 👁️ **Live Preview**: Real-time preview of React applications
-- 💾 **Save & Load**: Save projects locally and reload them later
-- 🎨 **Theme Switcher**: Toggle between dark and light themes
-- ⚡ **Auto-save**: Automatic project saving (toggleable)
-- 📱 **Responsive Design**: Works on desktop and tablet screens
+🚩 Core Capabilities
+🧩 Essential Features
 
-### View Modes
-- **Editor Only**: Focus on coding
-- **Preview Only**: Focus on output
-- **Split View**: See both editor and preview side-by-side
+📂 Project & File Management – Create, rename, organize, and delete files within your workspace.
 
-## 🚀 Getting Started
+💡 Live Code Editor – Integrated Sandpack editor featuring syntax highlighting and instant feedback.
 
-### Prerequisites
-- Node.js (v14 or higher)
-- MongoDB (local or Atlas)
+🔄 Real-Time Preview – See your React application update as you type.
 
-### Installation
+💾 Smart Save System – Save projects locally with both auto-save and manual save options.
 
-1. **Clone the repository**
-```bash
+🎨 Theme Switcher – Switch effortlessly between light and dark modes.
+
+⚙️ Auto-Save Toggle – Enable or disable background saving with one click.
+
+📱 Responsive Interface – Works smoothly on desktops and tablets.
+
+🪟 View Layout Modes
+
+🧱 Editor Only – Focus purely on writing code.
+
+🪞 Split View – Code and preview side-by-side in real time.
+
+👁️ Preview Only – Concentrate on how your app looks and behaves.
+
+🚀 Getting Started
+✅ Requirements
+
+Node.js v14+
+
+MongoDB (local instance or MongoDB Atlas cloud database)
+
+⚙️ Installation Guide
+
+Clone the Repository
+
 git clone https://github.com/yourusername/cipherstudio.git
 cd cipherstudio
-```
 
-2. **Backend Setup**
-```bash
+
+Setup the Backend
+
 cd backend
 npm install
 cp .env.example .env
-# Update .env with your MongoDB connection string
+# Update .env with your MongoDB connection URI
 npm start
-```
 
-3. **Frontend Setup**
-```bash
-cd frontend
+
+Setup the Frontend
+
+cd ../frontend
 npm install
 npm start
-```
 
-The application will be running at:
-- Frontend: http://localhost:3000
-- Backend: http://localhost:5000
 
-### Quick run (development)
+🌐 Frontend runs on http://localhost:3000
 
-From the project root you can start both frontend and backend in development mode with one command:
+⚙️ Backend runs on http://localhost:5000
 
-```powershell
-cd 'c:\Users\DELL\OneDrive\Desktop\CIPHER'
+💨 Quick Launch (Development Mode)
+
+From the root directory:
+
 npm run dev
-```
 
-This uses `concurrently` to run the frontend (`react-scripts start`) and backend (`nodemon server.js`) together. Frontend is served at http://localhost:3000 and backend at http://localhost:5000 by default.
 
-## 📖 Usage
+This uses concurrently to run both frontend (react-scripts start) and backend (nodemon server.js) together.
 
-### Creating a New File
-1. Click the "+" button in the file manager
-2. Enter a filename (e.g., `MyComponent.js`)
-3. Start coding!
+🧭 Usage Guide
+📄 Create a New File
 
-### Saving Your Project
-- **Auto-save**: Enabled by default, saves after 2 seconds of inactivity
-- **Manual Save**: Click the "Save" button in the toolbar
+Click the “➕” icon in the file manager.
 
-### Switching Views
-Use the view buttons in the toolbar:
-- **Code Icon**: Editor only
-- **Split Icon**: Both editor and preview
-- **Eye Icon**: Preview only
+Enter a filename (e.g., App.js).
 
-### Changing Themes
-Click the sun/moon icon in the toolbar to toggle between dark and light themes.
+Start building your React component!
 
-## 🏗️ Project Structure
+💾 Save Your Work
 
-```
+Auto-Save: Enabled by default (saves every 2 seconds of inactivity).
+
+Manual Save: Use the “💾 Save” button in the toolbar.
+
+🖥️ Switch View Modes
+
+Use the toolbar icons:
+
+🧱 Code Icon → Editor Only
+
+⚖️ Split Icon → Split View
+
+👁️ Eye Icon → Preview Only
+
+🌗 Change Theme
+
+Click the 🌞/🌙 icon in the toolbar to toggle between dark and light modes instantly.
+
+🏗️ Project Architecture
 cipherstudio/
-├── frontend/              # React frontend
+├── frontend/                 # React-based frontend
 │   ├── src/
-│   │   ├── components/    # UI components
-│   │   ├── services/     # API services
-│   │   └── App.js        # Main app component
-│   └── package.json
-├── backend/               # Node.js backend
-│   ├── server.js         # Express server
-│   └── package.json
-└── README.md
-```
-
-## 🛠️ Tech Stack
-
-### Frontend
-- **React**: UI framework
-- **Sandpack**: Code execution and live preview
-- **React Icons**: Icon library
-- **CSS3**: Styling
-
-### Backend
-- **Node.js**: Runtime
-- **Express**: Web framework
-- **MongoDB**: Database
-- **Mongoose**: ODM
-
-## 📁 Project Structure
-
-```
-cipherstudio/
-├── frontend/              # React frontend application
-│   ├── src/
-│   │   ├── components/   # UI components (IDE, FileManager, Toolbar)
-│   │   ├── services/     # API service layer
-│   │   ├── App.js        # Main application component
-│   │   ├── index.js      # Entry point
-│   │   └── index.css     # Global styles
+│   │   ├── components/       # IDE, FileManager, Toolbar components
+│   │   ├── services/         # API handling & helper functions
+│   │   ├── App.js            # Main entry component
+│   │   ├── index.js          # Root render file
+│   │   └── index.css         # Global styling
 │   └── public/
-├── backend/               # Node.js backend API
-│   ├── server.js         # Express server
+├── backend/                  # Node.js & Express backend
+│   ├── server.js             # Main server entry
 │   └── package.json
-├── README.md              # This file
-├── QUICKSTART.md          # Quick start guide
-├── DEPLOYMENT.md          # Deployment instructions
-├── FEATURES.md            # Feature documentation
-└── CONTRIBUTING.md        # Contribution guidelines
-```
+├── README.md
+├── QUICKSTART.md
+├── FEATURES.md
+├── DEPLOYMENT.md
+└── CONTRIBUTING.md
 
-## 📚 API Reference
+🧰 Technology Stack
+🎨 Frontend
 
-### Projects Endpoints
+React.js – Component-based UI framework
 
-#### Create Project
-```http
+Sandpack – Interactive code execution environment
+
+React Icons – Clean, scalable icons
+
+CSS3 – Modern styling with responsive layouts
+
+⚙️ Backend
+
+Node.js – JavaScript runtime
+
+Express.js – Backend web framework
+
+MongoDB – NoSQL database
+
+Mongoose – Object Data Modeling for MongoDB
+
+📡 API Endpoints
+🪄 Projects API
+➕ Create Project
 POST /api/projects
 Content-Type: application/json
 
 {
-  "projectId": "project-123",
-  "userId": "user-1",
-  "title": "My Project",
+  "projectId": "project-001",
+  "userId": "user-123",
+  "title": "My React App",
   "files": [...]
 }
-```
 
-#### Get Project
-```http
+📥 Get Project
 GET /api/projects/:projectId
-```
 
-#### Update Project
-```http
+✏️ Update Project
 PUT /api/projects/:projectId
 Content-Type: application/json
 
 {
-  "files": [...],
-  "title": "Updated Title"
+  "title": "Updated Project Title",
+  "files": [...]
 }
-```
 
-#### Delete Project
-```http
+🗑️ Delete Project
 DELETE /api/projects/:projectId
-```
 
-## 🎯 Future Enhancements
+🔮 Planned Enhancements
 
-- [ ] User authentication and authorization
-- [ ] Project sharing and collaboration
-- [ ] Code snippets library
-- [ ] Export project as ZIP
-- [ ] Import from GitHub
-- [ ] Multiple language support
-- [ ] Package management
-- [ ] Git integration
-- [ ] Deployment to hosting platforms
+ 🔐 User authentication & access control
 
-## 🤝 Contributing
+ 👥 Real-time collaboration & sharing
 
-Contributions are welcome! Please feel free to submit a Pull Request.
+ 📦 GitHub integration for import/export
 
-## 📝 License
+ 📚 Snippets library for quick components
+
+ 📁 Export projects as ZIP files
+
+ 🌍 Multi-language editor support
+
+ ⚙️ Package installation management
+
+ 🚀 One-click deployment to hosting platforms
+
+🤝 Contributing
+
+Contributions, ideas, and feedback are always welcome!
+To contribute:
+
+Fork the repository
+
+Create a feature branch (git checkout -b feature/new-feature)
+
+Commit your changes
+
+Open a pull request 🚀
+
+🧾 License
 
 This project is licensed under the MIT License.
+Feel free to modify and distribute under the same terms.
 
-## 🙏 Acknowledgments
+💖 Acknowledgments
 
-- [Sandpack](https://sandpack.codesandbox.io/) for code execution
-- [React](https://reactjs.org/) for the UI framework
-- [CodeSandbox](https://codesandbox.io/) for inspiration
+Sandpack
+ — for the interactive code editor
 
+React
+ — the foundation of the UI
 
+CodeSandbox
+ — inspiration behind live code preview
 
----
-
-Made with ❤️ using React, Node.js, and MongoDB
-
+🧠 Built with Passion using React, Node.js, and MongoDB ⚛️
